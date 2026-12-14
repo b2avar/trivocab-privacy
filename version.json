@@ -1,5 +1,6 @@
 {
-  "ios": "2.0.0",
+  "ios": "2.0.1",
+  "minIos": "2.0.0",
   "android": "2.0.0",
   "messageTr": "Trivocab 2.0 geldi: yeni tasarım, hikâyeler ve rozetler",
   "messageEn": "Trivocab 2.0 is here: a new design, stories and badges",
