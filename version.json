@@ -1,11 +1,12 @@
 {
   "ios": "2.0.1",
   "minIos": "2.0.0",
-  "android": "2.0.0",
-  "messageTr": "Trivocab 2.0 geldi: yeni tasarım, hikâyeler ve rozetler",
-  "messageEn": "Trivocab 2.0 is here: a new design, stories and badges",
-  "notesTr": ["Baştan tasarlanmış arayüz, açık ve koyu tema", "Yol haritası, testle seviye açma ve seri koruma"],
-  "notesEn": ["A fully redesigned interface with light and dark themes", "Roadmap, unlock-by-test and streak freezes"],
+  "android": "2.0.2",
+  "minAndroid": "2.0.0",
+  "messageTr": "Trivocab'ın yeni sürümü hazır",
+  "messageEn": "A new version of Trivocab is ready",
+  "notesTr": ["Görünüm iyileştirmeleri", "Hata düzeltmeleri ve performans iyileştirmeleri"],
+  "notesEn": ["Display improvements", "Bug fixes and performance improvements"],
   "storeIos": "https://apps.apple.com/app/id6814996367",
   "storeAndroid": "https://play.google.com/store/apps/details?id=com.b2avargames.trivocab"
 }
